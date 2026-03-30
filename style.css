@@ -1,0 +1,388 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 50px;
+    background: white;
+    border-bottom: 1px solid #ddd;
+}
+
+.logo {
+    background-color: #14a851;
+    color: white;
+    padding: 8px 18px;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+/* আগের CSS এর সাথে এগুলো মিলিয়ে নিন বা আপডেট করুন */
+
+.nav-links {
+    display: flex;
+    gap: 45px;
+}
+
+/* a ট্যাগ থেকে আন্ডারলাইন সরানোর জন্য */
+.nav-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none; /* আন্ডারলাইন রিমুভ করবে */
+    color: #000;
+    transition: 0.3s; /* স্মুথ ট্রানজিশন */
+}
+
+/* মাউস নিলে রঙ পরিবর্তন হবে (Active effect) */
+.nav-item:hover {
+    color: #14a851; /* সবুজাভ রঙ হবে */
+}
+
+.nav-item:hover svg {
+    stroke: #14a851; /* আইকনের রঙও পরিবর্তন হবে */
+}
+
+.nav-item span {
+    font-weight: 800;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+.login {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.login i {
+    font-size: 26px;
+}
+/* প্রোডাক্ট পেজের লেআউট */
+.product-page {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.page-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.page-title h1 {
+    font-size: 48px;
+    margin-bottom: 5px;
+    font-weight: normal;
+}
+
+.page-title p {
+    color: #888;
+    font-size: 14px;
+}
+
+/* ফিল্টার বার */
+.filter-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    font-size: 14px;
+    color: #666;
+}
+
+.sort-dropdown {
+    padding: 8px 15px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    outline: none;
+}
+
+/* প্রোডাক্ট গ্রিড (৪টি করে কার্ড এক লাইনে) */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.product-card {
+    background: #fff;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.product-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.product-info {
+    padding: 15px 0;
+    text-align: left;
+}
+
+.product-info h3 {
+    font-size: 14px;
+    font-weight: normal;
+    color: #333;
+    margin-bottom: 8px;
+    line-height: 1.4;
+}
+
+.product-info .price {
+    font-weight: bold;
+    color: #000;
+}
+
+/* মাউস নিলে হালকা শ্যাডো হবে */
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+/* মোবাইল রেসপনসিভ (ফোনে ২টি করে কার্ড দেখাবে) */
+@media (max-width: 768px) {
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+/* Login Page Specific Styles */
+.login-body {
+    background: radial-gradient(circle, #333 0%, #111 100%); /* আপনার হিরো সেকশনের মতো ডার্ক থিম */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.login-container {
+    background: #fff;
+    padding: 40px;
+    border-radius: 20px;
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+}
+
+.login-logo {
+    background-color: #14a851;
+    color: white;
+    display: inline-block;
+    padding: 10px 25px;
+    border-radius: 12px;
+    font-weight: bold;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.login-container h2 {
+    margin-bottom: 10px;
+    font-size: 22px;
+    color: #333;
+}
+
+.login-container p {
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+/* Input Fields */
+.input-group {
+    position: relative;
+    margin-bottom: 20px;
+}
+
+.input-group i {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #aaa;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px 15px 12px 45px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+    font-size: 16px;
+    box-sizing: border-box;
+    transition: 0.3s;
+}
+
+.input-group input:focus {
+    border-color: #14a851;
+}
+
+/* Form Options */
+.form-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    margin-bottom: 25px;
+    color: #666;
+}
+
+.form-options a {
+    color: #14a851;
+    text-decoration: none;
+}
+
+/* Login Button */
+.login-btn {
+    width: 100%;
+    background-color: #14a851;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-btn:hover {
+    background-color: #0f8a41;
+}
+
+.login-footer {
+    margin-top: 25px;
+    font-size: 14px;
+    color: #666;
+}
+
+.login-footer a {
+    color: #14a851;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.back-home {
+    margin-top: 20px;
+}
+
+.back-home a {
+    color: #888;
+    text-decoration: none;
+    font-size: 13px;
+}
+/* হিরো ব্যানার সেকশন */
+.hero-banner-section {
+    width: 100%; /* পুরো স্ক্রিন জুড়ে থাকবে */
+    background-color: #f0f2f5; /* ছবির চারপাশের সাদা অংশ ঢাকতে ফেসবুকের মতো হালকা ব্যাকগ্রাউন্ড */
+    padding: 0; /* কোনো এক্সট্রা জায়গা থাকবে না */
+    overflow: hidden; /* ছবি বাইরে গেলে কেটে যাবে */
+}
+
+/* ইমেজ র‍্যাপার (ইমেজটি সুন্দরভাবে মাঝখানে রাখতে) */
+.banner-wrapper {
+    max-width: 1200px; /* ছবিটি যেন অনেক বড় না হয়ে যায়, তাই একটি সর্বোচ্চ মাপ */
+    margin: 30px auto; /* উপরে-নিচে হালকা জায়গা এবং মাঝখানে রাখতে */
+    padding: 0 20px; /* মোবাইল স্ক্রিনে হালকা ফাঁকা রাখতে */
+    display: flex;
+    justify-content: center;
+}
+
+/* আসল ইমেজ */
+.banner-wrapper img {
+    width: 100%; /* কন্টেইনারের পুরো জায়গা নেবে */
+    height: auto; /* ছবির রেশিও ঠিক রাখবে */
+    display: block; /* নিচের কোনো এক্সট্রা গ্যাপ সরানোর জন্য */
+    border-radius: 12px; /* ছবির কোনাগুলো হালকা গোল করতে, দেখতে প্রিমিয়াম লাগবে */
+    box-shadow: 0 8px 24px rgba(0,0,0,0.15); /* ছবির নিচে সুন্দর শ্যাডো দিতে */
+    border: 2px solid rgba(0,0,0,0.05); /* হালকা আউটলাইন */
+}
+
+/* মোবাইল এবং ছোট স্ক্রিনের জন্য (Responsive) */
+@media (max-width: 768px) {
+    .banner-wrapper {
+        margin: 15px auto; /* ছোট স্ক্রিনে মার্জিন কম হবে */
+        padding: 0 10px; /* মোবাইল স্ক্রিনে ফাঁকা আরও কম হবে */
+    }
+    
+    .banner-wrapper img {
+        border-radius: 8px; /* ছোট স্ক্রিনে রেডিয়াস কম হবে */
+    }
+}
+/* মোবাইল ডিভাইসের জন্য (৭৬৮ পিক্সেলের নিচে) */
+@media (max-width: 768px) {
+    .navbar {
+        flex-wrap: wrap; /* কন্টেন্ট বেশি হলে নিচে চলে আসবে */
+        padding: 15px;
+        justify-content: space-between;
+    }
+
+    .nav-left {
+        order: 1; /* লোগো বামে থাকবে */
+    }
+
+    .nav-right {
+        order: 2; /* বাটন ডানে থাকবে */
+    }
+
+    .nav-fill {
+        order: 3; /* আইকনগুলো নিচে চলে আসবে */
+        width: 100%; /* পুরো জায়গা নেবে */
+        justify-content: center;
+        margin-top: 15px;
+        border-top: 1px solid #f5f5f5;
+        padding-top: 10px;
+        gap: 40px;
+    }
+    
+    .brand-logo {
+        font-size: 16px;
+        padding: 6px 12px;
+    }
+
+    .order-now-btn {
+        padding: 6px 12px;
+        font-size: 14px;
+    }
+}
+
+/* অতি ক্ষুদ্র মোবাইল ফোনের জন্য (৪৮০ পিক্সেল) */
+@media (max-width: 480px) {
+    @media (max-width: 768px) {
+    .navbar {
+        flex-wrap: wrap; /* কন্টেন্ট বেশি হলে নিচে চলে আসবে */
+        padding: 15px;
+        justify-content: space-between;
+    }
+
+    .nav-left {
+        order: 1; /* লোগো বামে থাকবে */
+    }
+
+    .nav-right {
+        order: 2; /* বাটন ডানে থাকবে */
+    }
+
+    .nav-fill {
+        order: 3; /* আইকনগুলো নিচে চলে আসবে */
+        width: 100%; /* পুরো জায়গা নেবে */
+        justify-content: center;
+        margin-top: 15px;
+        border-top: 1px solid #f5f5f5;
+        padding-top: 10px;
+        gap: 40px;
+    }
+    
+    .brand-logo {
+        font-size: 16px;
+        padding: 6px 12px;
+    }
+
+    .order-now-btn {
+        padding: 6px 12px;
+        font-size: 14px;
+    }
+}
+}
